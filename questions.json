@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which unit fits?<br><img width='30%' src='./question/2.png'>",
+    "options": ["L", "mL"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which unit fits?<br><img width='30%' src='./question/3.png'>",
+    "options": ["L", "mL"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Which unit fits?<br><img width='30%' src='./question/4.png'>",
+    "options": ["L", "mL"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Which unit fits?<br><img width='40%' src='./question/5.png'>",
+    "options": ["L", "mL"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Which unit fits?<br><img width='30%' src='./question/6.png'>",
+    "options": ["L", "mL"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Which unit fits?<br><img width='30%' src='./question/7.png'>",
+    "options": ["L", "mL"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Which unit fits?<br><img width='40%' src='./question/8.png'>",
+    "options": ["L", "mL"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Which unit fits?<br><img width='30%' src='./question/9.png'>",
+    "options": ["L", "mL"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Which unit fits?<br><img width='30%' src='./question/10.png'>",
+    "options": ["L", "mL"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Which unit fits?<br><img width='30%' src='./question/11.png'>",
+    "options": ["L", "mL"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which is more: 750 mL or 1 L?",
+    "options": ["750 mL", "1 L"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "3 bottles of 1 L each = ? L",
+    "options": ["1 L", "2 L", "3 L", "4 L"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Which is correct?",
+    "options": ["1 L = 100 mL", "1 L = 1000 mL", "1 L = 10mL", "1 L = 10000 mL"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which is larger: 2 L or 1500 mL?",
+    "options": ["2 L", "1500 mL"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Which is smaller: 500 mL or 1.5 L?",
+    "options": ["500 mL", "1.5 L"],
+    "correct": 0
+  }
+]
